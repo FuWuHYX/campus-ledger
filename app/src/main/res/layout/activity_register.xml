@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cl_bg"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/auth_margin"
+        android:paddingTop="@dimen/spacing_xl"
+        android:paddingEnd="@dimen/auth_margin"
+        android:paddingBottom="@dimen/auth_margin">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:text="创建新账号"
+            android:textColor="@color/cl_text_primary"
+            android:textSize="@dimen/text_page_title"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="@dimen/spacing_xs"
+            android:text="注册后自动初始化默认收支分类"
+            android:textColor="@color/cl_text_secondary"
+            android:textSize="@dimen/text_caption" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/auth_margin"
+            android:background="@drawable/bg_card"
+            android:elevation="2dp"
+            android:orientation="vertical"
+            android:padding="@dimen/card_padding">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/spacing_xs"
+                android:text="账号"
+                android:textColor="@color/cl_text_secondary"
+                android:textSize="@dimen/text_caption" />
+
+            <EditText
+                android:id="@+id/et_username"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/input_height"
+                android:layout_marginTop="@dimen/spacing_sm"
+                android:background="@drawable/bg_input_field"
+                android:drawableStart="@drawable/ic_user"
+                android:drawablePadding="@dimen/spacing_sm"
+                android:hint="请输入用户名"
+                android:importantForAutofill="no"
+                android:inputType="text"
+                android:paddingStart="@dimen/spacing_md"
+                android:paddingEnd="@dimen/spacing_md"
+                android:singleLine="true"
+                android:textColor="@color/cl_text_primary"
+                android:textColorHint="@color/cl_text_secondary"
+                android:textSize="@dimen/text_body" />
+
+            <TextView
+                android:id="@+id/tv_username_error"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/spacing_xs"
+                android:layout_marginTop="@dimen/spacing_xs"
+                android:textColor="@color/cl_error_text"
+                android:textSize="12sp"
+                android:visibility="gone" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/spacing_xs"
+                android:layout_marginTop="@dimen/input_gap"
+                android:text="手机号（选填）"
+                android:textColor="@color/cl_text_secondary"
+                android:textSize="@dimen/text_caption" />
+
+            <EditText
+                android:id="@+id/et_phone"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/input_height"
+                android:layout_marginTop="@dimen/spacing_sm"
+                android:background="@drawable/bg_input_field"
+                android:drawableStart="@drawable/ic_user"
+                android:drawablePadding="@dimen/spacing_sm"
+                android:hint="11 位手机号（选填）"
+                android:importantForAutofill="no"
+                android:inputType="phone"
+                android:maxLength="11"
+                android:paddingStart="@dimen/spacing_md"
+                android:paddingEnd="@dimen/spacing_md"
+                android:singleLine="true"
+                android:textColor="@color/cl_text_primary"
+                android:textColorHint="@color/cl_text_secondary"
+                android:textSize="@dimen/text_body" />
+
+            <TextView
+                android:id="@+id/tv_phone_error"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/spacing_xs"
+                android:layout_marginTop="@dimen/spacing_xs"
+                android:textColor="@color/cl_error_text"
+                android:textSize="12sp"
+                android:visibility="gone" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/spacing_xs"
+                android:layout_marginTop="@dimen/input_gap"
+                android:text="密码"
+                android:textColor="@color/cl_text_secondary"
+                android:textSize="@dimen/text_caption" />
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/input_height"
+                android:layout_marginTop="@dimen/spacing_sm">
+
+                <EditText
+                    android:id="@+id/et_password"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/bg_input_field"
+                    android:drawableStart="@drawable/ic_lock"
+                    android:drawablePadding="@dimen/spacing_sm"
+                    android:hint="6-32 位，至少 2 种字符"
+                    android:importantForAutofill="no"
+                    android:inputType="textPassword"
+                    android:paddingStart="@dimen/spacing_md"
+                    android:paddingEnd="44dp"
+                    android:singleLine="true"
+                    android:textColor="@color/cl_text_primary"
+                    android:textColorHint="@color/cl_text_secondary"
+                    android:textSize="@dimen/text_body" />
+
+                <ImageView
+                    android:id="@+id/iv_eye_password"
+                    android:layout_width="40dp"
+                    android:layout_height="match_parent"
+                    android:layout_gravity="end"
+                    android:contentDescription="显示或隐藏密码"
+                    android:padding="8dp"
+                    android:src="@drawable/ic_eye" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/tv_password_error"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/spacing_xs"
+                android:layout_marginTop="@dimen/spacing_xs"
+                android:textColor="@color/cl_error_text"
+                android:textSize="12sp"
+                android:visibility="gone" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/spacing_xs"
+                android:layout_marginTop="4dp"
+                android:text="至少包含数字、小写字母、大写字母中的 2 种"
+                android:textColor="@color/cl_text_secondary"
+                android:textSize="11sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/spacing_xs"
+                android:layout_marginTop="@dimen/input_gap"
+                android:text="确认密码"
+                android:textColor="@color/cl_text_secondary"
+                android:textSize="@dimen/text_caption" />
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/input_height"
+                android:layout_marginTop="@dimen/spacing_sm">
+
+                <EditText
+                    android:id="@+id/et_confirm"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/bg_input_field"
+                    android:drawableStart="@drawable/ic_lock_check"
+                    android:drawablePadding="@dimen/spacing_sm"
+                    android:hint="请再次输入密码"
+                    android:importantForAutofill="no"
+                    android:inputType="textPassword"
+                    android:paddingStart="@dimen/spacing_md"
+                    android:paddingEnd="44dp"
+                    android:singleLine="true"
+                    android:textColor="@color/cl_text_primary"
+                    android:textColorHint="@color/cl_text_secondary"
+                    android:textSize="@dimen/text_body" />
+
+                <ImageView
+                    android:id="@+id/iv_eye_confirm"
+                    android:layout_width="40dp"
+                    android:layout_height="match_parent"
+                    android:layout_gravity="end"
+                    android:contentDescription="显示或隐藏密码"
+                    android:padding="8dp"
+                    android:src="@drawable/ic_eye" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/tv_confirm_error"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/spacing_xs"
+                android:layout_marginTop="@dimen/spacing_xs"
+                android:textColor="@color/cl_error_text"
+                android:textSize="12sp"
+                android:visibility="gone" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/spacing_xs"
+                android:layout_marginTop="@dimen/input_gap"
+                android:text="性别"
+                android:textColor="@color/cl_text_secondary"
+                android:textSize="@dimen/text_caption" />
+
+            <Spinner
+                android:id="@+id/sp_gender"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/input_height"
+                android:layout_marginTop="@dimen/spacing_sm"
+                android:background="@drawable/bg_input_field"
+                android:paddingStart="@dimen/spacing_md"
+                android:paddingEnd="@dimen/spacing_md"
+                android:spinnerMode="dropdown" />
+
+            <Button
+                android:id="@+id/btn_register"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/input_height"
+                android:layout_marginTop="@dimen/card_padding"
+                android:background="@drawable/bg_button_main"
+                android:enabled="false"
+                android:text="注 册"
+                android:textAllCaps="false"
+                android:textColor="@color/button_main_text"
+                android:textSize="@dimen/text_body" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_back_login"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="@dimen/spacing_lg"
+            android:background="?attr/selectableItemBackground"
+            android:padding="@dimen/spacing_sm"
+            android:text="已有账号？返回登录"
+            android:textColor="@color/cl_primary_text"
+            android:textSize="@dimen/text_body" />
+
+        <TextView
+            android:id="@+id/tv_consent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="@dimen/auth_margin"
+            android:text="注册即表示同意《用户协议》与《隐私政策》"
+            android:textColor="@color/cl_text_secondary"
+            android:textSize="11sp" />
+    </LinearLayout>
+</ScrollView>

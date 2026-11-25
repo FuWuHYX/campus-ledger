@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- 主题色：柔和薄荷绿（低饱和） -->
+    <color name="cl_primary">#2AA98F</color>
+    <color name="cl_primary_dark">#1E8773</color>
+    <color name="cl_primary_light">#E6F6F2</color>
+    <!-- 小字号文字专用色，避免与按钮填充色混用 -->
+    <color name="cl_primary_text">#167263</color>
+    <color name="cl_error_text">#A6514D</color>
+    <color name="cl_warning_text">#8F6A1E</color>
+
+    <!-- 卡片 / 输入框表面色，暗黑模式由 values-night 覆盖 -->
+    <color name="cl_surface">#FFFFFF</color>
+    <color name="cl_ripple">#332AA98F</color>
+    <color name="cl_button_disabled">#DCE7E4</color>
+    <color name="cl_input_bg">#F4F8F6</color>
+    <color name="cl_input_bg_focused">#FFFFFF</color>
+    <color name="cl_avatar_bg">#E3F4EF</color>
+
+    <!-- 收支语义色：收入薄荷绿、支出低饱和红 -->
+    <color name="cl_income">#2AA98F</color>
+    <color name="cl_expense">#D97A7A</color>
+    <color name="cl_danger">#A6514D</color>
+    <color name="cl_warning">#E0A34E</color>
+
+    <!-- 背景 / 文本 / 分隔 -->
+    <color name="cl_bg">#F6FAF9</color>
+    <color name="cl_text_primary">#1E2A28</color>
+    <color name="cl_text_secondary">#66756F</color>
+    <color name="cl_divider">#E3ECEA</color>
+
+    <!-- 图表分类配色 -->
+    <color name="cl_chart_1">#2AA98F</color>
+    <color name="cl_chart_2">#22C55E</color>
+    <color name="cl_chart_3">#F59E0B</color>
+    <color name="cl_chart_4">#8B5CF6</color>
+    <color name="cl_chart_5">#06B6D4</color>
+    <color name="cl_chart_6">#EF4444</color>
+    <color name="cl_chart_7">#F97316</color>
+    <color name="cl_chart_8">#64748B</color>
+</resources>

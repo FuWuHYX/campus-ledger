@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="page_margin">24dp</dimen>
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">12dp</dimen>
+    <dimen name="spacing_lg">16dp</dimen>
+    <dimen name="spacing_xl">24dp</dimen>
+    <dimen name="card_padding">20dp</dimen>
+    <dimen name="card_gap">16dp</dimen>
+    <dimen name="radius_card">20dp</dimen>
+    <dimen name="radius_button">10dp</dimen>
+    <dimen name="radius_button_lg">14dp</dimen>
+    <dimen name="radius_input_field">12dp</dimen>
+    <dimen name="input_height">52dp</dimen>
+    <dimen name="input_gap">14dp</dimen>
+    <dimen name="auth_margin">24dp</dimen>
+    <dimen name="radius_input">8dp</dimen>
+    <dimen name="icon_chip">18dp</dimen>
+    <dimen name="icon_size">24dp</dimen>
+    <dimen name="text_page_title">26sp</dimen>
+    <dimen name="text_card_title">17sp</dimen>
+    <dimen name="text_title">20sp</dimen>
+    <dimen name="text_body">16sp</dimen>
+    <dimen name="text_caption">13sp</dimen>
+</resources>

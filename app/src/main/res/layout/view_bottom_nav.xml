@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 底部导航：4 个常规 Tab + 中间记一笔按钮 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/cl_surface"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:elevation="8dp"
+    android:orientation="horizontal"
+    android:paddingTop="@dimen/spacing_sm"
+    android:paddingBottom="@dimen/spacing_sm">
+
+    <TextView
+        android:id="@+id/nav_home"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:layout_weight="1"
+        android:background="?attr/selectableItemBackground"
+        android:drawableTop="@drawable/ic_home"
+        android:drawablePadding="2dp"
+        android:drawableTint="@color/cl_text_secondary"
+        android:gravity="center"
+        android:text="首页"
+        android:textColor="@color/cl_text_secondary"
+        android:textSize="10sp" />
+
+    <TextView
+        android:id="@+id/nav_records"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:layout_weight="1"
+        android:background="?attr/selectableItemBackground"
+        android:drawableTop="@drawable/ic_list"
+        android:drawablePadding="2dp"
+        android:drawableTint="@color/cl_text_secondary"
+        android:gravity="center"
+        android:text="记录列表"
+        android:textColor="@color/cl_text_secondary"
+        android:textSize="10sp" />
+
+    <FrameLayout
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:layout_weight="1"
+        android:clipChildren="false"
+        android:clipToPadding="false">
+
+        <ImageView
+            android:id="@+id/btn_nav_add"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_fab"
+            android:contentDescription="记一笔"
+            android:elevation="12dp"
+            android:padding="14dp"
+            android:src="@drawable/ic_plus" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/nav_statistics"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:layout_weight="1"
+        android:background="?attr/selectableItemBackground"
+        android:drawableTop="@drawable/ic_pie"
+        android:drawablePadding="2dp"
+        android:drawableTint="@color/cl_text_secondary"
+        android:gravity="center"
+        android:text="消费统计"
+        android:textColor="@color/cl_text_secondary"
+        android:textSize="10sp" />
+
+    <TextView
+        android:id="@+id/nav_profile"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:layout_weight="1"
+        android:background="?attr/selectableItemBackground"
+        android:drawableTop="@drawable/ic_user_circle"
+        android:drawablePadding="2dp"
+        android:drawableTint="@color/cl_text_secondary"
+        android:gravity="center"
+        android:text="个人中心"
+        android:textColor="@color/cl_text_secondary"
+        android:textSize="10sp" />
+</LinearLayout>

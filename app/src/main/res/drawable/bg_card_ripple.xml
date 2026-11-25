@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 可点击卡片：20dp 圆角 + 水波纹，用于快捷入口等按钮 -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="@color/cl_ripple">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/cl_surface" />
+            <corners android:radius="@dimen/radius_card" />
+        </shape>
+    </item>
+</ripple>

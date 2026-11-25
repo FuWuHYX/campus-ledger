@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- 暗黑主题：状态栏随深灰背景切换为浅色图标 -->
+    <style name="Base.Theme.CampusLedger" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/cl_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">@color/cl_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowAnimationStyle">@style/WindowAnimation</item>
+    </style>
+</resources>

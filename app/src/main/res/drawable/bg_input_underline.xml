@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 无边框输入框：默认浅灰底线，聚焦时切换为薄荷绿细下划线 -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_focused="true">
+        <layer-list>
+            <item android:gravity="bottom">
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/cl_primary" />
+                    <size android:height="2dp" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item>
+        <layer-list>
+            <item android:gravity="bottom">
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/cl_divider" />
+                    <size android:height="1dp" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

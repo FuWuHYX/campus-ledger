@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 登录/注册主按钮文字：禁用时用深色文字保证在浅色禁用背景上清晰可见 -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/cl_text_secondary" android:state_enabled="false" />
+    <item android:color="@color/white" />
+</selector>

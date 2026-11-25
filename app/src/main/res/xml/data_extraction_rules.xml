@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+   数据提取规则（Android 11 及以上生效）。
+   云备份与设备迁移均只携带业务数据库；显式 include 后其余数据
+   （含登录会话 campus_session.xml）都不会被提取，迁移完成后需重新登录。
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <include domain="database" path="campus_ledger.db" />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="database" path="campus_ledger.db" />
+    </device-transfer>
+</data-extraction-rules>

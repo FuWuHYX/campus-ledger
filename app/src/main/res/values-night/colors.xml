@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 暗黑模式：深灰底 + 提亮文字，主色适当降低亮度避免刺眼 -->
+    <color name="cl_primary">#239A82</color>
+    <color name="cl_primary_dark">#46C9AE</color>
+    <color name="cl_primary_light">#1E3A34</color>
+    <color name="cl_primary_text">#4FC9AD</color>
+    <color name="cl_error_text">#E89090</color>
+    <color name="cl_warning_text">#E3B341</color>
+
+    <color name="cl_surface">#222B2D</color>
+    <color name="cl_ripple">#33FFFFFF</color>
+    <color name="cl_button_disabled">#333E3B</color>
+    <color name="cl_input_bg">#2A3436</color>
+    <color name="cl_input_bg_focused">#313D3F</color>
+    <color name="cl_avatar_bg">#1F4A41</color>
+
+    <color name="cl_income">#4FC9AD</color>
+    <color name="cl_expense">#E89090</color>
+    <color name="cl_danger">#7E3C39</color>
+    <color name="cl_warning">#E3B341</color>
+
+    <color name="cl_bg">#161C1D</color>
+    <color name="cl_text_primary">#EAF2F0</color>
+    <color name="cl_text_secondary">#9AA9A5</color>
+    <color name="cl_divider">#2C3734</color>
+</resources>

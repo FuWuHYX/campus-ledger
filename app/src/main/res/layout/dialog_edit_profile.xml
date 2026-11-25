@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 编辑资料弹窗：用户名 + 性别 + 头像配色 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="@dimen/card_padding">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="用户名"
+        android:textColor="@color/cl_text_secondary"
+        android:textSize="@dimen/text_caption" />
+
+    <EditText
+        android:id="@+id/et_dialog_username"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/input_height"
+        android:layout_marginTop="@dimen/spacing_sm"
+        android:background="@drawable/bg_input_field"
+        android:hint="请输入用户名"
+        android:importantForAutofill="no"
+        android:inputType="text"
+        android:paddingStart="@dimen/spacing_md"
+        android:paddingEnd="@dimen/spacing_md"
+        android:singleLine="true"
+        android:textColor="@color/cl_text_primary"
+        android:textColorHint="@color/cl_text_secondary"
+        android:textSize="@dimen/text_body" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/input_gap"
+        android:text="手机号"
+        android:textColor="@color/cl_text_secondary"
+        android:textSize="@dimen/text_caption" />
+
+    <EditText
+        android:id="@+id/et_dialog_phone"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/input_height"
+        android:layout_marginTop="@dimen/spacing_sm"
+        android:background="@drawable/bg_input_field"
+        android:hint="选填，11 位手机号"
+        android:importantForAutofill="no"
+        android:inputType="phone"
+        android:maxLength="11"
+        android:paddingStart="@dimen/spacing_md"
+        android:paddingEnd="@dimen/spacing_md"
+        android:singleLine="true"
+        android:textColor="@color/cl_text_primary"
+        android:textColorHint="@color/cl_text_secondary"
+        android:textSize="@dimen/text_body" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/input_gap"
+        android:text="性别"
+        android:textColor="@color/cl_text_secondary"
+        android:textSize="@dimen/text_caption" />
+
+    <Spinner
+        android:id="@+id/sp_dialog_gender"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/input_height"
+        android:layout_marginTop="@dimen/spacing_sm"
+        android:background="@drawable/bg_input_field"
+        android:paddingStart="@dimen/spacing_md"
+        android:paddingEnd="@dimen/spacing_md"
+        android:spinnerMode="dropdown" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/input_gap"
+        android:text="头像配色"
+        android:textColor="@color/cl_text_secondary"
+        android:textSize="@dimen/text_caption" />
+
+    <Spinner
+        android:id="@+id/sp_dialog_color"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/input_height"
+        android:layout_marginTop="@dimen/spacing_sm"
+        android:background="@drawable/bg_input_field"
+        android:paddingStart="@dimen/spacing_md"
+        android:paddingEnd="@dimen/spacing_md"
+        android:spinnerMode="dropdown" />
+</LinearLayout>

@@ -1,0 +1,43 @@
+# Gradle
+.gradle/
+build/
+.kotlin/
+
+# IDE
+.idea/
+.fleet/
+*.iml
+*.ipr
+*.iws
+
+# Android Studio / 本地环境配置（含本机 SDK 路径，禁止提交）
+local.properties
+/captures
+.externalNativeBuild/
+.cxx/
+
+# 构建产物
+*.apk
+*.aab
+*.hprof
+app/release/
+
+# 签名文件（禁止提交）
+*.jks
+*.keystore
+
+# 课程设计报告与文档（含个人信息，不提交）
+*.docx
+*.doc
+*.odt
+*.wps
+
+# 运行截图与临时文件
+.screenshots/
+
+# 日志
+*.log
+
+# 操作系统
+.DS_Store
+Thumbs.db

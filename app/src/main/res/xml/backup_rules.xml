@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+   全量备份规则（Android 11 以下生效）。
+   只备份业务数据库；显式 include 后其余数据（含保存登录会话的
+   campus_session.xml）都不会进入备份，换机/恢复后回到登录页重新登录。
+-->
+<full-backup-content>
+    <include domain="database" path="campus_ledger.db" />
+</full-backup-content>
